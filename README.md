@@ -28,4 +28,4 @@ Next.js · React · TypeScript · Tailwind CSS · Three.js · React Three Fiber<
 
 ## Contact
 
-[studiosajtova@gmail.com](mailto:studiosajtova@gmail.com) · [LinkedIn](https://www.linkedin.com/in/a-matovic-983406341/) · [Portfolio](https://andrejamatovic.tech)
+[studiosajtova@gmail.com](mailto:studiosajtova@gmail.com) · [LinkedIn](https://www.linkedin.com/in/andrejamatovic) · [Portfolio](https://andrejamatovic.tech)
