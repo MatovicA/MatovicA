@@ -12,6 +12,9 @@ Backend for programming colloquia: task download inside a time window, ZIP submi
 **Outreach Pro** (TypeScript, TanStack Start, React, Supabase and PostgreSQL, Gemini)
 A private internal tool that separates what was observed on a business's website from what is only assumed, and enforces that rule in TypeScript, on the server and in PostgreSQL (row-level security, constraint triggers, SECURITY DEFINER functions). Model output is checked against the evidence before a person sees it. Built with AI assistance. 393 unit tests, 143 database integration tests and 13 SQL test files pass at the verified commit. The repository is private; the design is described in the [case study](https://andrejamatovic.tech/work/outreach-pro).
 
+**RAG retrieval evaluation** (Python, sentence-transformers, FAISS)
+Coursework for Advanced Databases, written alone: fixed-size versus paragraph chunking over 30 Serbian Wikipedia articles, with an exact FAISS index. A later 41-question offline evaluation, prepared with AI assistance, includes questions the corpus cannot answer and reports confidence intervals. The two chunkings are not distinguishable on that set, a similarity threshold does not reliably separate unanswerable questions, and answer generation was not evaluated. [Repository](https://github.com/MatovicA/rag-retrieval-evaluation)
+
 **Interactive portfolio** (Next.js, React, Three.js, React Three Fiber)
 Case studies told through one WebGL scene, with a complete static version for phones, reduced motion and browsers without WebGL. 76 tests pass. [andrejamatovic.tech](https://andrejamatovic.tech)
 
