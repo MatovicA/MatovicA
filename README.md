@@ -1,31 +1,30 @@
 # Andreja Matović
 
-I study Software Engineering at RAF (Računarski fakultet) in Belgrade. My work is full-stack product engineering, from the data model and server logic to the interface, with a particular focus on interactive web experiences. Alongside it, I'm building toward cybersecurity.
+I am a third-year Software Engineering student at the Faculty of Computing (RAF) in Belgrade. I am interested in software reliability, automated testing, software security and AI systems, and I like work where a rule is written down, enforced in code and then tested.
 
-Portfolio and case studies: **[andrejamatovic.tech](https://andrejamatovic.tech)**
+Portfolio and case studies: [andrejamatovic.tech](https://andrejamatovic.tech)
 
 ## Selected work
 
-**Outreach Pro** · internal tool<br>
-A research and outreach system for Studio Sajtova: evidence first, then a question. What was observed on a business's site, what is only assumed, and what the client has confirmed are kept apart in the data model, and the rules are enforced in Postgres.<br>
-TanStack Start · React · TypeScript · Supabase · Resend · Google Places API<br>
-Private, sign-in-only application · [Case study](https://andrejamatovic.tech/work/outreach-pro)
+**University Exam and Assessment Platform** (Java 21, Spring Boot, JPA, MySQL, JWT)
+Backend for programming colloquia: task download inside a time window, ZIP submission, grading with line comments, result publishing. Built jointly with Jakov Nedeljković for the Software Development course. 519 automated tests pass on H2, including a test where eight concurrent submissions give exactly one 201 and seven 409 responses, enforced by a unique constraint with file cleanup on rollback. MySQL behaviour is not verified. The source is private for now.
 
-**Digitalni unuk** · live<br>
-Patient help with phones, computers and online services, for the person who needs it and for the family members who help them.<br>
-Next.js · React · TypeScript · Tailwind CSS · Motion<br>
-[digitalniunuk.app](https://www.digitalniunuk.app) · [Case study](https://andrejamatovic.tech/work/digitalni-unuk)
+**Outreach Pro** (TypeScript, TanStack Start, React, Supabase and PostgreSQL, Gemini)
+A private internal tool that separates what was observed on a business's website from what is only assumed, and enforces that rule in TypeScript, on the server and in PostgreSQL (row-level security, constraint triggers, SECURITY DEFINER functions). Model output is checked against the evidence before a person sees it. Built with AI assistance. 393 unit tests, 143 database integration tests and 13 SQL test files pass at the verified commit. The repository is private; the design is described in the [case study](https://andrejamatovic.tech/work/outreach-pro).
 
-**Studio Sajtova** · live<br>
-A web design and development service for local businesses. Founder; product, design direction and implementation of the site.<br>
-TanStack Start · React · Vite · Tailwind CSS · Web3Forms · Cloudflare<br>
-[studiosajtova.com](https://studiosajtova.com) · [Case study](https://andrejamatovic.tech/work/studio-sajtova)
+**Interactive portfolio** (Next.js, React, Three.js, React Three Fiber)
+Case studies told through one WebGL scene, with a complete static version for phones, reduced motion and browsers without WebGL. 76 tests pass. [andrejamatovic.tech](https://andrejamatovic.tech)
 
-**Interactive portfolio** · live<br>
-Case studies told through one WebGL scene, with a complete static version for phones, reduced motion and browsers without WebGL. Statically generated; case-study content is written as claims with evidence.<br>
-Next.js · React · TypeScript · Tailwind CSS · Three.js · React Three Fiber<br>
-[andrejamatovic.tech](https://andrejamatovic.tech)
+Also live: [Digitalni unuk](https://www.digitalniunuk.app), a guide to phones and online services for older people, and [Studio Sajtova](https://studiosajtova.com), a web design service I founded.
+
+## Skills
+
+- Languages: Java, TypeScript, Python, SQL
+- Backend: Spring Boot, Spring Security, JPA and Hibernate, PostgreSQL, Supabase
+- Frontend: React, Next.js, TanStack Start, Tailwind CSS, Three.js
+- Testing: JUnit, MockMvc, Vitest, SQL-level tests
+- Tools: Git, Maven, Docker
 
 ## Contact
 
-[studiosajtova@gmail.com](mailto:studiosajtova@gmail.com) · [LinkedIn](https://www.linkedin.com/in/andrejamatovic) · [Portfolio](https://andrejamatovic.tech)
+[studiosajtova@gmail.com](mailto:studiosajtova@gmail.com), [LinkedIn](https://www.linkedin.com/in/andrejamatovic), [Portfolio](https://andrejamatovic.tech)
