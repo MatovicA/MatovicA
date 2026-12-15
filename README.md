@@ -16,7 +16,7 @@ A private internal tool that separates what was observed on a business's website
 Coursework for Advanced Databases, written alone: fixed-size versus paragraph chunking over 30 Serbian Wikipedia articles, with an exact FAISS index. A later 41-question offline evaluation, prepared with AI assistance, includes questions the corpus cannot answer and reports confidence intervals. The two chunkings are not distinguishable on that set, a similarity threshold does not reliably separate unanswerable questions, and answer generation was not evaluated. [Repository](https://github.com/MatovicA/rag-retrieval-evaluation)
 
 **Interactive portfolio** (Next.js, React, Three.js, React Three Fiber)
-Case studies told through one WebGL scene, with a complete static version for phones, reduced motion and browsers without WebGL. 76 tests pass. [andrejamatovic.tech](https://andrejamatovic.tech)
+Case studies told through one WebGL scene, with a complete static version for phones, reduced motion and browsers without WebGL. 76 tests pass. [andrejamatovic.tech](https://andrejamatovic.tech) | [source](https://github.com/MatovicA/portfolio-site)
 
 Also live: [Digitalni unuk](https://www.digitalniunuk.app), a guide to phones and online services for older people, and [Studio Sajtova](https://studiosajtova.com), a web design service I founded.
 
